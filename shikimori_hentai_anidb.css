@@ -1,3 +1,9 @@
+/* Базовые стили для корректного отображения заменённых постеров без ломки сетки */
+.c-poster img[data-anidb-replaced="1"],
+.b-db_entry .c-poster img[data-anidb-replaced="1"] {
+  object-fit: cover;
+}
+
 /* В ссылке есть буква перед айди
 (39963) Yubisaki kara Honki no Netsujou: Osananajimi wa Shouboushi anidb.net/a14924
 */
